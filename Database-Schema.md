@@ -5,7 +5,7 @@
 | username    | string    | not null, unique |
 | email | string | not null, unique |
 | password | binary(hashed) | not null |
-| profileImageUrl    | string    | unique |
+| profileImageUrl    | string    | |
 | created_at | datetime | not null |
 | updated-at | datetime | not null |
 * unique: true on `username` and `email`
