@@ -1,8 +1,8 @@
-## Welcome to the Momentum wiki!
+## Welcome to the Music Dot wiki!
 
 This example will be based on [Eventbrite](https://www.eventbrite.com/)
 
-Musicdot, an Eventbrite clone, a website for users to publish music festival events, as well as users can search, book and save these music festival events.
+Music Dot, an Eventbrite clone, a website for users to publish music festival events, as well as users can search, book, and save these music festival events.
 
 # [Feature List](https://github.com/JanaeCui/Musicdot/wiki/MVP-Feature-List)
 
@@ -20,7 +20,7 @@ Schema of the PostgresQL database
 
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-# [Frontend Routes](https://github.com/Bsnernier/Momentum/wiki/Frontend-Routes)
+# [Frontend Routes](https://github.com/JanaeCui/Musicdot/wiki/Frontend-Routes)
 
 Routes that return an HTML page that the user can interact with
 
