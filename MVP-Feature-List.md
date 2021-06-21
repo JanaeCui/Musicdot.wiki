@@ -18,11 +18,11 @@ Music Dot, an Eventbrite clone, a website for users to publish music festival ev
 > * Logged in users can edit and delete their own events
 > * All users can view a sampling of the most recent Music Dot events.
 
-# 4. Momentum Tickets
+# 4. Music Dot Tickets
 > * Logged in users can browse their tickets on the tickets page.
 > * Logged in users can click the shopping car button to save the event to the tickets page.
 
-# 5. Momentum Bookmarks
+# 5. Music Dot Bookmarks
 > * Logged in users can bookmark events
 > * Logged in users can see their bookmark events on the bookmarks page
 > * Logged in users can remove their own bookmark from Music Dot events
