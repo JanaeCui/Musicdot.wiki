@@ -23,7 +23,7 @@
 | date | datetime | not null |
 | price | integer | not null |
 | capacity | integer | not null |
-| sescription     | text      | not null |
+| description    | text      | not null |
 | created_at | datetime | not null |
 | updated-at | datetime | not null |
 * `hostId` references `users` table
