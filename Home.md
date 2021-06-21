@@ -8,7 +8,7 @@ Musicdot, an Eventbrite clone, a website for users to publish music festival eve
 
 List of features needed for the minimum viable product, MVP
 
-# [User Stories](https://github.com/Bsnernier/Momentum/wiki/User-Stories)
+# [User Stories](https://github.com/JanaeCui/Musicdot/wiki/User-Stories)
 
 List of user stories for each feature and their respective acceptance criteria
 
