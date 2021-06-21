@@ -1,6 +1,6 @@
 ## MVP List
 
-Momentum, a Medium clone, is a website where users can share travel destinations, recommendations, and interact with other travelers' posts.
+Musicdot, an Eventbrite clone, a website for users to publish music festival events, as well as users can search, book and save these music festival events.
 
 # 1. New account creation, log-in, log-out, and guest/demo log-in 
 > * Users can create an account 
