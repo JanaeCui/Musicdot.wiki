@@ -4,7 +4,7 @@ This example will be based on [Eventbrite](https://www.eventbrite.com/)
 
 Musicdot, an Eventbrite clone, a website for users to publish music festival events, as well as users can search, book and save these music festival events.
 
-# [Feature List](https://github.com/Bsnernier/Momentum/wiki/MVP-Feature-List)
+# [Feature List](https://github.com/JanaeCui/Musicdot/wiki/MVP-Feature-List)
 
 List of features needed for the minimum viable product, MVP
 
