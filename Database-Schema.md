@@ -71,7 +71,7 @@
 | column name | data type |      details        |
 |-------------|-----------|---------------------|
 | id          | integer   | not null, primary key|
-| url       | string  | not null            |
+| eventImageUrl       | string  | not null            |
 | created_at  | datetime  | not null            |
 | updated-at  | datetime  | not null            |
             
@@ -80,7 +80,7 @@
 |-------------|-----------|---------------------|
 | id          | integer   | not null, primary key|
 | title       | string  | not null            |
-| url       | string  | not null            |
+| eventMusicUrl       | string  | not null            |
 | created_at  | datetime  | not null            |
 | updated-at  | datetime  | not null            |
 
