@@ -12,7 +12,7 @@ List of features needed for the minimum viable product, MVP
 
 List of user stories for each feature and their respective acceptance criteria
 
-# [Database Schema](https://github.com/Bsnernier/Momentum/wiki/Database-Schema)
+# [Database Schema](https://github.com/JanaeCui/Musicdot/wiki/Database-Schema)
 
 Schema of the PostgresQL database
 
