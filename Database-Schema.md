@@ -18,7 +18,7 @@
 | venueId | integer | not null, foreignKey |
 | imageId | integer | not null, foreignKey |
 | musicId | integer | foreignKey |
-| category | string | not null, foreignKey |
+| category | string | not null|
 | title | string | not null |
 | date | datetime | not null |
 | price | integer | not null |
